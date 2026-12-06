@@ -1,0 +1,12 @@
+# 依赖与本地产物
+node_modules/
+
+# 打包产物（发布件放上一级目录）
+*.tgz
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
